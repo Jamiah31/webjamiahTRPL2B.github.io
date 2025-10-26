@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jurusan Teknologi Informasi</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+  <div class="container-fluid">
+  <div class="row bg-primary">
+    <div class="d-flex justify-content-end align-items-center gap-2" style="height: 40px;">
+      <i class="bi bi-facebook text-white"></i>
+      <i class="bi bi-instagram text-white"></i>
+      <i class="bi bi-youtube text-white"></i>
+      <i class="bi bi-search text-white"></i>
+    </div>
+  </div>
+</div>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="logo-ti-pnp-05-1.png" alt="Logo TI">
+      </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+		  <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Profil
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="sejarah.html">Sejarah</a></li>
+            <li><a class="dropdown-item" href="visimisi.html">Visi dan Misi</a></li>
+            <li><a class="dropdown-item" href="tujuan.html">Tujuan Strategis</a></li>
+            <li><a class="dropdown-item" href="#">Sasaran Strategis</a></li>
+            <li><a class="dropdown-item" href="struktur.html">Struktur Organisasi</a></li>
+            <li><a class="dropdown-item" href="#">Pimpinan Jurusan</a></li>
+            <li><a class="dropdown-item" href="#">Dosen/Staf Pengajar</a></li>
+            <li><a class="dropdown-item" href="#">Fasilitas</a></li>
+          </ul>
+        </li>
+       
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Program Studi
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="trpl.html">D4 Teknologi Rekayasa Perangkat Lunak</a></li>
+            <li><a class="dropdown-item" href="animasi.html">D4 Animasi</a></li>
+            <li><a class="dropdown-item" href="manajemen.html">D3 Manajemen Informatika</a></li>
+            <li><a class="dropdown-item" href="tekom.html">D3 Teknik Komputer</a></li>
+            <li><a class="dropdown-item" href="ajk.html">D2 Administrasi Jaringan Komputer</a></li>
+            <li><a class="dropdown-item" href="sistem.html">D3 Sistem Informasi (PSDKU Tanah Datar)</a></li>
+            <li><a class="dropdown-item" href="mipalalawan.html">D3 Manajemen Informatika (PSDKU Palalawan)</a></li>
+            <li><a class="dropdown-item" href="tekomsolsel.html">D3 Teknik Komputer (PSDKU Solok Selatan)</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Akademik
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="akreditasi.html">Akreditasi</a></li>
+            <li><a class="dropdown-item" href="kalender.html">Kelender Akademik</a></li>
+            <li><a class="dropdown-item" href="sop.html">SOP-Panduan</a></li>
+            <li><a class="dropdown-item" href="ukt.html">Uang Kuliah Tunggal</a></li>
+            <li><a class="dropdown-item" href="prestasi.html">Prestasi Mahasiswa</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Penelitian
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Jurnal</a></li>
+            <li><a class="dropdown-item" href="#">Academy</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Hubungi Kami
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="contact.html">Hubungi Kami</a></li>
+            <li><a class="dropdown-item" href="#">Saran dan Masukan</a></li>
+            <li><a class="dropdown-item" href="#">Chatbot Interaktif</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <style>
+        body {
+            background-color: #f5f5f5;
+        }
+        
+        .navbar-custom {
+            background-color: #2c2c2c;
+        }
+        
+        .navbar-brand {
+            color: #9e9e9e !important;
+            font-size: 1.25rem;
+        }
+        
+        .nav-link {
+            color: #ffffff !important;
+        }
+        
+        .nav-link:hover {
+            color: #cccccc !important;
+        }
+        
+        .breadcrumb {
+            background-color: transparent;
+            padding: 1.5rem 0;
+        }
+        
+        .login-container {
+            background-color: #ffffff;
+            padding: 2rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .info-box {
+            background-color: #ffffff;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .info-header {
+            background-color: #4a90c5;
+            color: white;
+            padding: 1rem;
+            border-radius: 5px 5px 0 0;
+            font-weight: 500;
+        }
+        
+        .info-content {
+            padding: 1.5rem;
+            line-height: 1.8;
+        }
+        
+        .btn-login {
+            background-color: #337ab7;
+            border-color: #2e6da4;
+            color: white;
+            padding: 0.5rem 2rem;
+        }
+        
+        .btn-login:hover {
+            background-color: #286090;
+            border-color: #204d74;
+            color: white;
+        }
+        
+        .form-control:focus {
+            border-color: #66afe9;
+            box-shadow: 0 0 8px rgba(102, 175, 233, 0.6);
+        }
+        
+        .footer {
+            margin-top: 3rem;
+            padding: 1.5rem 0;
+            border-top: 1px solid #e0e0e0;
+            color: #666;
+        }
+        
+        a.text-primary {
+            color: #337ab7 !important;
+            text-decoration: none;
+        }
+        
+        a.text-primary:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="#">Sistim Informasi UKT PNP</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Data UKT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mt-4">
+        <!-- Breadcrumb -->
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Login</li>
+            </ol>
+        </nav>
+
+        <div class="row">
+            <!-- Login Form -->
+            <div class="col-lg-5 mb-4">
+                <div class="login-container">
+                    <h2 class="mb-4">Login</h2>
+                    <p class="text-muted mb-4">Please fill out the following fields to login:</p>
+                    
+                    <form>
+                        <div class="mb-3">
+                            <label for="username" class="form-label fw-bold">Username</label>
+                            <input type="text" class="form-control" id="username" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="password" class="form-label fw-bold">Password</label>
+                            <input type="password" class="form-control" id="password" required>
+                        </div>
+                        
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="checkbox" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">
+                                Remember Me
+                            </label>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <small class="text-muted">
+                                Jika Lupa Password <a href="#" class="text-primary">reset it</a><br>
+                                Verifikasi email baru? <a href="#" class="text-primary">Resend</a>
+                            </small>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-login">Login</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Information Box -->
+            <div class="col-lg-7">
+                <div class="info-box">
+                    <div class="info-header">
+                        Informasi
+                    </div>
+                    <div class="info-content">
+                        <p class="mb-3">
+                            PENDAFTARAN ULANG CALON MAHASISWA BARU POLITEKNIK NEGERI PADANG 
+                            PROGRAM STUDI DIPLOMA TIGA BAHASA INGGRIS SELEKSI PORTOFOLIO NILAI 
+                            RAPOR TAHUN AKADEMIK 2025/2026 MULAI TANGGAL 22 - 24 JULI 2025
+                        </p>
+                        
+                        <p class="mb-3">
+                            PENDAFTARAN ULANG CALON MAHASISWA BARU POLITEKNIK NEGERI PADANG 
+                            PROGRAM STUDI DILUAR KAMPUS UTAMA (PSDKU) BERDASARKAN SELEKSI 
+                            PORTOFOLIO NILAI RAPOR TAHUN AKADEMIK 2025/2026 MULAI TANGGAL 22 - 24 
+                            JULI 2025
+                        </p>
+                        
+                        <p class="mb-3">
+                            LAKUKAN PENGISIAN DATA DENGAN BENAR, KEMUDIAN SIMPAN. SETELAH ITU 
+                            UPLOAD SYARAT YANG DIMINTA. FINALISASI DILAKUKAN JIKA SEMUA DATA DAN 
+                            DOKUMEN YANG DIMINTA SELESAI DIKERJAKAN.
+                        </p>
+                        
+                        <p class="mb-3">
+                            SETELAH FINALISASI, TIDAK BISA LAGI DILAKUKAN EDIT DATA. UPLOAD 
+                            DUKUMEN MASIH BISA DILAKUKAN SAMPAI TANGGAL 24 JULI 2025
+                        </p>
+                        
+                        <div class="mt-4 p-3 bg-light rounded">
+                            <p class="mb-1"><strong>Login untuk peserta</strong></p>
+                            <p class="mb-1">Username : nisn</p>
+                            <p class="mb-0">Password : Tanggal lahir (ddmmyyyy)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <small>© Sistim Informasi UKT PNP 2025</small>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small>Powered by Politeknik Negeri Padang</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+         <!-- Footer -->
+<footer class="bg-dark text-white mt-5 pt-4 pb-3">
+  <div class="container">
+    <div class="row">
+      <!-- Logo dan alamat -->
+      <div class="col-md-4 mb-3">
+        <img src="logoti3-white.png" alt="Logo TI" class="mb-3" style="max-width: 200px;">
+        <p>
+          Kampus Politeknik Negeri Padang,<br>
+          Limau Manis Padang<br>
+          Kode Pos : 25176<br>
+          Phone : 0751-72590
+        </p>
+      </div>
+
+      <!-- Our Academy -->
+      <div class="col-md-3 mb-3">
+        <h6 class="fw-bold">OUR ACADEMY</h6>
+        <ul>
+          <li><a href="#" class="text-light text-decoration-none">MakroTik Academy</a></li>
+          <li><a href="#" class="text-light text-decoration-none">RedHat Academy</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Oracle Academy</a></li>
+          <li><a href="#" class="text-light text-decoration-none">AWS Educate</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Cisco Networking Academy</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Microsoft IT Academy</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 mb-3">
+        <h6 class="fw-bold">USEFULL LINKS</h6>
+        <ul>
+          <li><a href="#" class="text-light text-decoration-none">Academy</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Akreditasi</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Fasilitas</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Jurnal</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Saran dan Masukan</a></li>
+        </ul>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="col-md-2 mb-3">
+          <h6 class="fw-bold">FOLLOW US</h6>
+          
+          <div class="d-flex">
+              
+              <a href="#" class="text-white me-2">
+                <i class="bi bi-facebook"></i>
+                </a>
+              
+              <a href="#" class="text-white me-2"
+                  ><i class="bi bi-instagram"></i></a>
+              
+              <a href="#" class="text-white"
+                  ><i class="bi bi-youtube"></i></a>
+              
+          </div>
+      </div>
+              <hr class="border-light" />
+          
+      <div class="container">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+              
+              <p class="text-white mb-0">Jurusan Teknologi Informasi</p>
+              
+              <div class="d-flex">
+                  
+                  <a href="#" class="text-white me-2"
+                      ><i class="bi bi-facebook"></i></a>
+                  
+                  <a href="#" class="text-white me-2"
+                      ><i class="bi bi-instagram"></i></a>
+                  
+                  <a href="#" class="text-white"
+                      ><i class="bi bi-youtube"></i></i
+                  ></a>
+                  
+              </div>
+              
+          </div>
+      </div>
+    </div>
+ 
+  </div>
+</footer>
+
+<!-- Font Awesome untuk ikon sosial -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
